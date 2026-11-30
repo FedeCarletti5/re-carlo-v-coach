@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "status": "ok",
-  "generatedAt": "2026-11-23T16:13:53.214Z",
+  "generatedAt": "2026-11-30T17:11:21.492Z",
   "standardVersion": "1.0.0",
   "scan": {
-    "from": "2026-11-10",
-    "to": "2026-11-23",
+    "from": "2026-11-17",
+    "to": "2026-11-30",
     "windowDays": 14
   },
   "source": {
@@ -16,55 +16,55 @@
     {
       "key": "endurance",
       "label": "Endurance",
-      "resultCount": 18,
+      "resultCount": 19,
       "status": "ok"
     },
     {
       "key": "strength",
       "label": "Forza",
-      "resultCount": 14,
+      "resultCount": 16,
       "status": "ok"
     },
     {
       "key": "concurrent",
       "label": "Concurrent / hybrid",
-      "resultCount": 1,
+      "resultCount": 2,
       "status": "ok"
     },
     {
       "key": "hyrox",
       "label": "HYROX",
-      "resultCount": 0,
+      "resultCount": 1,
       "status": "ok"
     },
     {
       "key": "plyometric",
       "label": "Pliometria",
-      "resultCount": 3,
+      "resultCount": 4,
       "status": "ok"
     },
     {
       "key": "recovery",
       "label": "Recupero e sonno",
-      "resultCount": 57,
+      "resultCount": 77,
       "status": "ok"
     },
     {
       "key": "wearables",
       "label": "Wearable e HRV",
-      "resultCount": 21,
+      "resultCount": 31,
       "status": "ok"
     },
     {
       "key": "monitoring",
       "label": "Monitoraggio del carico",
-      "resultCount": 10,
+      "resultCount": 11,
       "status": "ok"
     },
     {
       "key": "return-to-sport",
       "label": "Return to sport",
-      "resultCount": 30,
+      "resultCount": 32,
       "status": "ok"
     }
   ],
@@ -1188,6 +1188,117 @@
       "lastSeenAt": "2026-10-19T10:58:40.427Z"
     },
     {
+      "pmid": "43106278",
+      "title": "Accentuated Eccentric Loading Versus Constant-Load Jump Training: A Systematic Review and Meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106278/",
+      "publishedAt": "2026-11-28",
+      "journal": "Sports medicine - open",
+      "authors": [
+        "Zhang X",
+        "Weakley J",
+        "Li H",
+        "Guo Y",
+        "Li Z",
+        "Chen Z"
+      ],
+      "domains": [
+        "plyometric"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "evidenceType": {
+        "key": "synthesis",
+        "tier": "B",
+        "label": "Revisione sistematica / meta-analisi"
+      },
+      "population": {
+        "key": "contextual",
+        "label": "Applicabilità contestuale"
+      },
+      "practicalRelevance": "medium",
+      "applicability": "to-review",
+      "agreementWithStandard": "to-review",
+      "reviewStatus": "candidate",
+      "firstSeenAt": "2026-11-30T17:11:21.492Z",
+      "lastSeenAt": "2026-11-30T17:11:21.492Z"
+    },
+    {
+      "pmid": "43106617",
+      "title": "Motor control exercises versus general strength training for non-specific chronic low back pain: a systematic review and meta‑analysis of lumbopelvic neuromuscular properties.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106617/",
+      "publishedAt": "2026-11-28",
+      "journal": "BMC musculoskeletal disorders",
+      "authors": [
+        "Öststorm L",
+        "Röijezon U",
+        "Jansson D",
+        "Berglund L"
+      ],
+      "domains": [
+        "strength"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis",
+        "Comparative Study"
+      ],
+      "evidenceType": {
+        "key": "synthesis",
+        "tier": "B",
+        "label": "Revisione sistematica / meta-analisi"
+      },
+      "population": {
+        "key": "contextual",
+        "label": "Applicabilità contestuale"
+      },
+      "practicalRelevance": "medium",
+      "applicability": "to-review",
+      "agreementWithStandard": "to-review",
+      "reviewStatus": "candidate",
+      "firstSeenAt": "2026-11-30T17:11:21.492Z",
+      "lastSeenAt": "2026-11-30T17:11:21.492Z"
+    },
+    {
+      "pmid": "43096161",
+      "title": "Physical exercise interventions for people with amyotrophic lateral sclerosis: a systematic review with meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43096161/",
+      "publishedAt": "2026-11-26",
+      "journal": "Neurodegenerative disease management",
+      "authors": [
+        "Herrera Rojas A",
+        "Villa Otero A",
+        "Reina Varona Á",
+        "Lerín Calvo A",
+        "Fernández Vázquez D",
+        "López VN"
+      ],
+      "domains": [
+        "strength"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidenceType": {
+        "key": "synthesis",
+        "tier": "B",
+        "label": "Revisione sistematica / meta-analisi"
+      },
+      "population": {
+        "key": "contextual",
+        "label": "Applicabilità contestuale"
+      },
+      "practicalRelevance": "medium",
+      "applicability": "to-review",
+      "agreementWithStandard": "to-review",
+      "reviewStatus": "candidate",
+      "firstSeenAt": "2026-11-30T17:11:21.492Z",
+      "lastSeenAt": "2026-11-30T17:11:21.492Z"
+    },
+    {
       "pmid": "43069651",
       "title": "Effects of Intermittent Hypoxia in Sprint Interval Training on Performance and Physiological Responses: A Systematic Review.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43069651/",
@@ -1928,6 +2039,77 @@
       "lastSeenAt": "2026-07-31T11:31:22.191Z"
     },
     {
+      "pmid": "43103022",
+      "title": "High overall return-to-sport rates but lower return to preinjury level and predominantly time-based clearance after medial patellofemoral ligament reconstruction: a systematic review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103022/",
+      "publishedAt": "2026-11-27",
+      "journal": "The Knee",
+      "authors": [
+        "van der List JP",
+        "Taoufik T",
+        "Levens E",
+        "Magnussen RA",
+        "Flanigan DC"
+      ],
+      "domains": [
+        "return-to-sport"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidenceType": {
+        "key": "synthesis",
+        "tier": "B",
+        "label": "Revisione sistematica / meta-analisi"
+      },
+      "population": {
+        "key": "limited",
+        "label": "Applicabilità limitata"
+      },
+      "practicalRelevance": "low",
+      "applicability": "to-review",
+      "agreementWithStandard": "to-review",
+      "reviewStatus": "candidate",
+      "firstSeenAt": "2026-11-30T17:11:21.492Z",
+      "lastSeenAt": "2026-11-30T17:11:21.492Z"
+    },
+    {
+      "pmid": "43103023",
+      "title": "Clinical outcomes after combined anterior cruciate ligament reconstruction and cartilage restoration: a systematic review with narrative synthesis and exploratory meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103023/",
+      "publishedAt": "2026-11-27",
+      "journal": "The Knee",
+      "authors": [
+        "Limaye D",
+        "Contreras A",
+        "Liu T",
+        "Kremen TJ"
+      ],
+      "domains": [
+        "return-to-sport"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidenceType": {
+        "key": "synthesis",
+        "tier": "B",
+        "label": "Revisione sistematica / meta-analisi"
+      },
+      "population": {
+        "key": "limited",
+        "label": "Applicabilità limitata"
+      },
+      "practicalRelevance": "low",
+      "applicability": "to-review",
+      "agreementWithStandard": "to-review",
+      "reviewStatus": "candidate",
+      "firstSeenAt": "2026-11-30T17:11:21.492Z",
+      "lastSeenAt": "2026-11-30T17:11:21.492Z"
+    },
+    {
       "pmid": "43033720",
       "title": "Quadriceps and hamstring tendon autografts show similar clinical outcomes but distinct strength-recovery profiles after primary anterior cruciate ligament reconstruction: A meta-analysis.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43033720/",
@@ -2072,190 +2254,6 @@
       "reviewStatus": "candidate",
       "firstSeenAt": "2026-11-02T13:40:45.980Z",
       "lastSeenAt": "2026-11-02T13:40:45.980Z"
-    },
-    {
-      "pmid": "42890719",
-      "title": "Double-Bundle Anterior Cruciate Ligament Reconstruction Provides Superior Short-to-Midterm Rotational Stability But Not Clinically Important Functional Gains Over Single-Bundle: A Systematic Review and Meta-analysis.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42890719/",
-      "publishedAt": "2026-10-16",
-      "journal": "Arthroscopy, sports medicine, and rehabilitation",
-      "authors": [
-        "Gutierrez-Moreno MA",
-        "Arámbula-Torres LE",
-        "Prieto-Baeza RA",
-        "Leal-Contreras C",
-        "Fuentes-Flores CA",
-        "Berumen-Nafarrate E"
-      ],
-      "domains": [
-        "return-to-sport"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "evidenceType": {
-        "key": "synthesis",
-        "tier": "B",
-        "label": "Revisione sistematica / meta-analisi"
-      },
-      "population": {
-        "key": "limited",
-        "label": "Applicabilità limitata"
-      },
-      "practicalRelevance": "low",
-      "applicability": "to-review",
-      "agreementWithStandard": "to-review",
-      "reviewStatus": "candidate",
-      "firstSeenAt": "2026-10-19T10:58:40.427Z",
-      "lastSeenAt": "2026-10-19T10:58:40.427Z"
-    },
-    {
-      "pmid": "42828697",
-      "title": "The Role of Psychosocial Factors in Returning to Physical Activity and Sport Among Female Football Players After Anterior Cruciate Ligament Injury: A Scoping Review.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42828697/",
-      "publishedAt": "2026-10-03",
-      "journal": "Sports medicine - open",
-      "authors": [
-        "Meredith S",
-        "Farley JB",
-        "Hunt J",
-        "Dent E"
-      ],
-      "domains": [
-        "return-to-sport"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "evidenceType": {
-        "key": "synthesis",
-        "tier": "B",
-        "label": "Revisione sistematica / meta-analisi"
-      },
-      "population": {
-        "key": "limited",
-        "label": "Applicabilità limitata"
-      },
-      "practicalRelevance": "low",
-      "applicability": "to-review",
-      "agreementWithStandard": "to-review",
-      "reviewStatus": "candidate",
-      "firstSeenAt": "2026-10-05T12:24:21.898Z",
-      "lastSeenAt": "2026-10-05T12:24:21.898Z"
-    },
-    {
-      "pmid": "42699740",
-      "title": "Effects of resistance training on balance-related physical performance in older adults with sarcopenic obesity: a systematic review and meta-analysis of randomized controlled trials.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42699740/",
-      "publishedAt": "2026-10-01",
-      "journal": "Journal of exercise science and fitness",
-      "authors": [
-        "Leung WKC",
-        "Yau CYC",
-        "Chan BCL",
-        "Wong YYY",
-        "Chow JNL",
-        "Lam SC"
-      ],
-      "domains": [
-        "strength"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "evidenceType": {
-        "key": "synthesis",
-        "tier": "B",
-        "label": "Revisione sistematica / meta-analisi"
-      },
-      "population": {
-        "key": "limited",
-        "label": "Applicabilità limitata"
-      },
-      "practicalRelevance": "low",
-      "applicability": "to-review",
-      "agreementWithStandard": "to-review",
-      "reviewStatus": "candidate",
-      "firstSeenAt": "2026-10-05T12:24:21.898Z",
-      "lastSeenAt": "2026-10-05T12:24:21.898Z"
-    },
-    {
-      "pmid": "42820456",
-      "title": "Labral Reconstruction of the Hip Provides Moderate Return to Sports for the Treatment of Labral Tears: A Systematic Review.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42820456/",
-      "publishedAt": "2026-10-01",
-      "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
-      "authors": [
-        "Tao X",
-        "Cheong T",
-        "Nawabi DH",
-        "Bin Abd Razak HR",
-        "Jian Hui ML"
-      ],
-      "domains": [
-        "return-to-sport"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Review"
-      ],
-      "evidenceType": {
-        "key": "synthesis",
-        "tier": "B",
-        "label": "Revisione sistematica / meta-analisi"
-      },
-      "population": {
-        "key": "limited",
-        "label": "Applicabilità limitata"
-      },
-      "practicalRelevance": "low",
-      "applicability": "to-review",
-      "agreementWithStandard": "to-review",
-      "reviewStatus": "candidate",
-      "firstSeenAt": "2026-10-05T12:24:21.898Z",
-      "lastSeenAt": "2026-10-05T12:24:21.898Z"
-    },
-    {
-      "pmid": "42823647",
-      "title": "Effectiveness of Neuromuscular Training and Training Load Management Interventions for Reducing Injury and Attrition in Tactical Recruits: A Systematic Review With Meta-Analysis.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42823647/",
-      "publishedAt": "2026-10-01",
-      "journal": "The Journal of orthopaedic and sports physical therapy",
-      "authors": [
-        "Mckee JR",
-        "Tessarin BM",
-        "Sutton V",
-        "Verhagen E",
-        "Nimphius S",
-        "Kemp JL"
-      ],
-      "domains": [
-        "monitoring"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Systematic Review",
-        "Meta-Analysis",
-        "Review"
-      ],
-      "evidenceType": {
-        "key": "synthesis",
-        "tier": "B",
-        "label": "Revisione sistematica / meta-analisi"
-      },
-      "population": {
-        "key": "limited",
-        "label": "Applicabilità limitata"
-      },
-      "practicalRelevance": "low",
-      "applicability": "to-review",
-      "agreementWithStandard": "to-review",
-      "reviewStatus": "candidate",
-      "firstSeenAt": "2026-10-05T12:24:21.898Z",
-      "lastSeenAt": "2026-10-05T12:24:21.898Z"
     }
   ],
   "review": {
