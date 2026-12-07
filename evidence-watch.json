@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "status": "ok",
-  "generatedAt": "2026-11-30T17:11:21.492Z",
+  "generatedAt": "2026-12-07T17:18:51.925Z",
   "standardVersion": "1.0.0",
   "scan": {
-    "from": "2026-11-17",
-    "to": "2026-11-30",
+    "from": "2026-11-24",
+    "to": "2026-12-07",
     "windowDays": 14
   },
   "source": {
@@ -16,55 +16,55 @@
     {
       "key": "endurance",
       "label": "Endurance",
-      "resultCount": 19,
+      "resultCount": 56,
       "status": "ok"
     },
     {
       "key": "strength",
       "label": "Forza",
-      "resultCount": 16,
+      "resultCount": 28,
       "status": "ok"
     },
     {
       "key": "concurrent",
       "label": "Concurrent / hybrid",
-      "resultCount": 2,
+      "resultCount": 1,
       "status": "ok"
     },
     {
       "key": "hyrox",
       "label": "HYROX",
-      "resultCount": 1,
+      "resultCount": 0,
       "status": "ok"
     },
     {
       "key": "plyometric",
       "label": "Pliometria",
-      "resultCount": 4,
+      "resultCount": 12,
       "status": "ok"
     },
     {
       "key": "recovery",
       "label": "Recupero e sonno",
-      "resultCount": 77,
+      "resultCount": 143,
       "status": "ok"
     },
     {
       "key": "wearables",
       "label": "Wearable e HRV",
-      "resultCount": 31,
+      "resultCount": 54,
       "status": "ok"
     },
     {
       "key": "monitoring",
       "label": "Monitoraggio del carico",
-      "resultCount": 11,
+      "resultCount": 23,
       "status": "ok"
     },
     {
       "key": "return-to-sport",
       "label": "Return to sport",
-      "resultCount": 32,
+      "resultCount": 93,
       "status": "ok"
     }
   ],
@@ -2039,6 +2039,76 @@
       "lastSeenAt": "2026-07-31T11:31:22.191Z"
     },
     {
+      "pmid": "43144794",
+      "title": "Comparison of endoscopic and open surgery for treatment of Haglund syndrome: a meta-analysis of comparative studies.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144794/",
+      "publishedAt": "2026-12-06",
+      "journal": "The Journal of foot and ankle surgery : official publication of the American College of Foot and Ankle Surgeons",
+      "authors": [
+        "Hu T",
+        "Yan Z",
+        "Pan Y",
+        "Yang J",
+        "Zhuang R",
+        "Guo W"
+      ],
+      "domains": [
+        "return-to-sport"
+      ],
+      "publicationTypes": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidenceType": {
+        "key": "synthesis",
+        "tier": "B",
+        "label": "Revisione sistematica / meta-analisi"
+      },
+      "population": {
+        "key": "limited",
+        "label": "Applicabilità limitata"
+      },
+      "practicalRelevance": "low",
+      "applicability": "to-review",
+      "agreementWithStandard": "to-review",
+      "reviewStatus": "candidate",
+      "firstSeenAt": "2026-12-07T17:18:51.925Z",
+      "lastSeenAt": "2026-12-07T17:18:51.925Z"
+    },
+    {
+      "pmid": "42688795",
+      "title": "Functional rehabilitation strategies for enhancing neuromuscular control after ACL reconstruction: A systematic review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42688795/",
+      "publishedAt": "2026-12-01",
+      "journal": "Hong Kong physiotherapy journal : official publication of the Hong Kong Physiotherapy Association Limited = Wu li chih liao",
+      "authors": [
+        "Kang M",
+        "Hwang B",
+        "Park H"
+      ],
+      "domains": [
+        "plyometric"
+      ],
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "evidenceType": {
+        "key": "synthesis",
+        "tier": "B",
+        "label": "Revisione sistematica / meta-analisi"
+      },
+      "population": {
+        "key": "limited",
+        "label": "Applicabilità limitata"
+      },
+      "practicalRelevance": "low",
+      "applicability": "to-review",
+      "agreementWithStandard": "to-review",
+      "reviewStatus": "candidate",
+      "firstSeenAt": "2026-12-07T17:18:51.925Z",
+      "lastSeenAt": "2026-12-07T17:18:51.925Z"
+    },
+    {
       "pmid": "43103022",
       "title": "High overall return-to-sport rates but lower return to preinjury level and predominantly time-based clearance after medial patellofemoral ligament reconstruction: a systematic review.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43103022/",
@@ -2183,77 +2253,6 @@
       "reviewStatus": "candidate",
       "firstSeenAt": "2026-11-16T13:50:48.993Z",
       "lastSeenAt": "2026-11-16T13:50:48.993Z"
-    },
-    {
-      "pmid": "42981589",
-      "title": "Intermittent Normobaric Hypoxia and Cardiac Autonomic Modulation in Adults: A Systematic Review.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42981589/",
-      "publishedAt": "2026-11-04",
-      "journal": "Applied physiology, nutrition, and metabolism = Physiologie appliquee, nutrition et metabolisme",
-      "authors": [
-        "Navarro-Gómez P",
-        "Vidal-Conti J"
-      ],
-      "domains": [
-        "wearables"
-      ],
-      "publicationTypes": [
-        "Journal Article"
-      ],
-      "evidenceType": {
-        "key": "synthesis",
-        "tier": "B",
-        "label": "Revisione sistematica / meta-analisi"
-      },
-      "population": {
-        "key": "limited",
-        "label": "Applicabilità limitata"
-      },
-      "practicalRelevance": "low",
-      "applicability": "to-review",
-      "agreementWithStandard": "to-review",
-      "reviewStatus": "candidate",
-      "firstSeenAt": "2026-11-09T14:05:32.172Z",
-      "lastSeenAt": "2026-11-09T14:05:32.172Z"
-    },
-    {
-      "pmid": "42966899",
-      "title": "Prevalence of Sleep Disorders in Patients With Knee, Hip, and Hand Osteoarthritis: A Systematic Review With Meta-Analysis.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42966899/",
-      "publishedAt": "2026-11-01",
-      "journal": "The Journal of orthopaedic and sports physical therapy",
-      "authors": [
-        "Krag-Andersen KK",
-        "van Zaane JH",
-        "Gaban GLNA",
-        "Bricca A",
-        "Ferreira P",
-        "Hall M"
-      ],
-      "domains": [
-        "recovery"
-      ],
-      "publicationTypes": [
-        "Journal Article",
-        "Systematic Review",
-        "Meta-Analysis",
-        "Review"
-      ],
-      "evidenceType": {
-        "key": "synthesis",
-        "tier": "B",
-        "label": "Revisione sistematica / meta-analisi"
-      },
-      "population": {
-        "key": "limited",
-        "label": "Applicabilità limitata"
-      },
-      "practicalRelevance": "low",
-      "applicability": "to-review",
-      "agreementWithStandard": "to-review",
-      "reviewStatus": "candidate",
-      "firstSeenAt": "2026-11-02T13:40:45.980Z",
-      "lastSeenAt": "2026-11-02T13:40:45.980Z"
     }
   ],
   "review": {
